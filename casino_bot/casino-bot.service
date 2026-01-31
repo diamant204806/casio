@@ -1,0 +1,45 @@
+[Unit]
+Description=Elite Casino Bot - Telegram Gambling Platform
+Documentation=file:///opt/casino_bot/README.md
+After=network.target
+
+[Service]
+Type=simple
+User=casino
+Group=casino
+WorkingDirectory=/home/casino/casino_bot
+
+# Команда запуска
+ExecStart=/bin/bash /home/casino/casino_bot/start.sh
+
+# Автоперезагрузка
+Restart=always
+RestartSec=10
+
+# Логирование
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=casino-bot
+
+# Безопасность
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/opt/casino_bot
+
+# Environment
+Environment="PYTHONUNBUFFERED=1"
+Environment="PATH=/opt/casino_bot/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+
+# Таймауты
+StartLimitInterval=600
+StartLimitBurst=5
+
+# Graceful shutdown
+KillMode=mixed
+KillSignal=SIGTERM
+TimeoutStopSec=30
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+2026-01-31 18:32:42,159 - __main__ - INFO - ==================================================
+2026-01-31 18:32:42,827 - __main__ - INFO - Bot Token: 8409690371:AAGarQUU4...
+2026-01-31 18:32:42,914 - __main__ - INFO - Owner ID: 7519170016
+2026-01-31 18:32:42,918 - __main__ - INFO - Database: ./casino.db
+2026-01-31 18:32:42,920 - __main__ - INFO - License Expiry: 2026-12-31
+2026-01-31 18:32:42,923 - __main__ - INFO - ==================================================
+2026-01-31 18:32:43,115 - database - INFO - Database initialized successfully
+2026-01-31 18:32:47,534 - __main__ - INFO - Bot commands set successfully
+2026-01-31 18:32:47,664 - __main__ - ERROR - Failed to send startup notification: Telegram server says - Bad Request: chat not found
+2026-01-31 18:32:50,809 - aiogram.dispatcher - INFO - Start polling
+2026-01-31 18:32:50,870 - aiogram.dispatcher - INFO - Run polling for bot @casino_Abizaniha_bot id=8409690371 - 'Casino'
+2026-01-31 18:42:19,971 - aiogram.dispatcher - INFO - Polling stopped
+2026-01-31 18:42:21,579 - aiogram.dispatcher - INFO - Polling stopped for bot @casino_Abizaniha_bot id=8409690371 - 'Casino'
